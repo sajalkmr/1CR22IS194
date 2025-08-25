@@ -1,0 +1,25 @@
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+dist/
+build/
+out/
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+coverage/
+*.tgz
+.pnpm-debug.log*
+Backend Test Submission\.env
